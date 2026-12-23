@@ -1,4 +1,4 @@
-# Internet-Speed-Network-Performance-Analytics-
+# Internet-Speed-Performance-Analytics-
 Python-based network performance analytics project analy download speed, upload speed, latency, signal strength, network types, providers, and connection quality
 🌐 Internet Speed & Network Performance Analytics
 
