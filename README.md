@@ -1,5 +1,5 @@
 # Internet-Speed-Network-Performance-Analytics-
-Python-based network performance analytics project analyzing download speed, upload speed, latency, signal strength, network types, providers, and connection quality
+Python-based network performance analytics project analy download speed, upload speed, latency, signal strength, network types, providers, and connection quality
 🌐 Internet Speed & Network Performance Analytics
 
 A Python-based data analytics project designed to analyze internet speed and network performance using real-world-style network metrics.
@@ -46,16 +46,6 @@ The project generates visualizations for:
 4. Download & Upload Speed Trends
 5. Connection Quality Distribution
 
-⚙️ Installation
-
-Clone the repository:
-
-git clone https://github.com/yourusername/Internet-Speed-Network-Performance-Analytics.git
-
-Move into the project directory:
-
-cd Internet-Speed-Network-Performance-Analytics
-
 Install dependencies:
 
 pip install -r requirements.txt
@@ -64,16 +54,7 @@ Run the project:
 
 python internet_network_performance.py
 
-📂 Project Structure
 
-Internet-Speed-Network-Performance-Analytics/
-│
-├── internet_network_performance.py
-├── internet_network_performance.csv
-├── requirements.txt
-├── README.md
-└── screenshots/
-    └── dashboard.png
 
 💡 Insights
 
